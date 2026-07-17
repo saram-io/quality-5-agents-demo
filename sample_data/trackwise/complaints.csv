@@ -1,0 +1,4 @@
+complaint_id,product,description,received_date,severity,status
+C-2024-091,mAb-142,"Vial with visible particles, lot A123",2024-09-15,Major,Open
+C-2024-088,mAb-141,Leaking syringe during administration,2024-08-22,Critical,Open
+C-2024-102,mAb-142,Patient reported mild injection site redness,2024-10-01,Minor,Closed

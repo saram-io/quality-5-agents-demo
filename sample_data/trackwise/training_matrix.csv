@@ -1,0 +1,7 @@
+role,sop_id,sop_title,required,frequency_days
+Manufacturing Operator,SOP-021,Gowning and Aseptic Behavior,Yes,365
+Manufacturing Operator,SOP-003,Deviation Management,Yes,365
+QC Analyst,SOP-045,OOS Investigation,Yes,365
+QA Specialist,SOP-003,Deviation Management,Yes,365
+QA Specialist,SOP-007,CAPA Management,Yes,365
+QA Specialist,SOP-012,Change Control Management,Yes,365

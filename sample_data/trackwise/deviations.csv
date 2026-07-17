@@ -1,0 +1,6 @@
+record_id,classification,product,site,description,root_cause,status,created_date,linked_capa
+DEV-2024-1845,Major,mAb-142,Dublin,Bioburden excursion in Grade C during buffer prep,Human Error - Aseptic Technique,Closed,2024-09-12,CAPA-2024-112
+DEV-2024-1721,Major,mAb-142,Dublin,"Bioburden 15 CFU in Grade C, limit 10",Environmental Control,Closed,2024-08-03,CAPA-2024-098
+DEV-2024-1655,Minor,mAb-141,Dublin,Documentation error in batch record step 4.2,Documentation,Closed,2024-07-22,
+DEV-2024-1901,Critical,mAb-142,Dublin,"Sterility test positive, investigation ongoing",Under Investigation,Open,2024-10-05,
+DEV-2023-1410,Major,mAb-142,Dublin,"Goggles fogged, operator continued work in Grade B",Aseptic Behavior,Closed,2023-11-20,CAPA-2023-087
